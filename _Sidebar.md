@@ -20,3 +20,4 @@
         * [[Register Hook|Builtins#register_hook]]
         * [[Register Tick|Builtins#register_tick]]
         * [[Get Metric|Builtins#get_metric]]
+    * [[Configuration|Config]]
