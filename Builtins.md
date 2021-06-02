@@ -66,3 +66,4 @@ get_metric will retrieve an internal metric from the game client, type and value
 | weapon::speed                | float   | 0.0     | Returns the attacks per second value for the players equipped item |
 | weapon::ammo_count_uses      | int     | -1      | Gets the ammo count of the current equipped item, as uses. |
 | weapon::ammo_count_absolute  | int     | -1      | Gets the ammo count of the current equipped item. |
+| ui::mouse_position           | Vec2D   | {x=0.0, y=0.0}  | Returns the x and y pixel coordinates of the players mouse on screen |
