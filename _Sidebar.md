@@ -4,6 +4,7 @@
 * [[Create An Addon|Create-A-New-Addon]]
 * Reference
     * [[Primitives|Reference---Primitives]]
+        * [[Adding Children|Reference---Primitives#adding-children]]
         * [[Canvas|Reference---Primitives#canvas]]
     * [[UI Methods|UI-Methods]]
         * [[Set Padding|UI-Methods#set_padding]]
