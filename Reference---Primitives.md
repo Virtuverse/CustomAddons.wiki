@@ -96,8 +96,32 @@ As per this image you can move the entire widget around its origin point using t
 ## Overlay
 - :heavy_check_mark: Supports Multiple Children
 
+An overlay lets you draw multiple widgets at the same level in the hierarchy that can overlap each other. 
+
+```lua
+overlay = draw_overlay()
+```
+
 ## Vertical & Horizontal Box
 - :heavy_check_mark: Supports Multiple Children
+
+Vertical and Horizontal boxes allow for widget children to align evenly fill the box's dimensions.
+
+```lua
+vbox = draw_vbox()
+hbox = draw_hbox()
+```
+
+```lua
+vbox = draw_vbox()
+
+image_1 = draw_image()
+image_2 = draw_image()
+add_to_panel{child=image_1.id, parent=vbox.id, valign="fill", size={"rule": "fill", 1.0}}
+add_to_panel{child=image_2.id, parent=vbox.id, valign="fill", size={"rule": "fill", 0.5}}
+```
+
+Will add two images to a vertical box, with the first taking up 2/3rds (1.0 / 1.0 + 0.5) of the total size of the vertical box, and the other taking up the remaining third.
 
 ## Size Box
 - :heavy_check_mark: Supports One Child
