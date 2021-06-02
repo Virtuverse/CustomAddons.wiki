@@ -60,6 +60,9 @@ get_metric will retrieve an internal metric from the game client, type and value
 | Metric                       | Type    | Default | Notes |
 | ---------------------------- | ------- | ------- | ----- |
 | weapon::recharge             | float   | 0.0     | Returns the current recharge percent of the players equipped equipment, from 0.0 being just used, to 1.0 is ready to use. |
-| weapon::durability           | float   | 0.0     | Returns the durability of the players equipped item in the range 0.0 (broken) to 1.0 (fully repaired). |
+| weapon::durability           | float   | 0.0     | Returns the durability of the players equipped item |
+| weapon::durability_percent   | float   | 0.0     | Returns the durability of the players equipped item in the range 0.0 (broken) to 1.0 (fully repaired). |
+| weapon::durability_max       | float   | 0.0     | Returns the maximum durability of the players equipped item |
+| weapon::speed                | float   | 0.0     | Returns the attacks per second value for the players equipped item |
 | weapon::ammo_count_uses      | int     | -1      | Gets the ammo count of the current equipped item, as uses. |
 | weapon::ammo_count_absolute  | int     | -1      | Gets the ammo count of the current equipped item. |
