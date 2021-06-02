@@ -6,3 +6,4 @@
         * [[Canvas|Reference---Primitives#canvas]]
     * [[UI Methods|UI-Methods]]
     * [[Builtins|Builtins]]
+        * [[Register Hook|Builtins#register_hook]]
