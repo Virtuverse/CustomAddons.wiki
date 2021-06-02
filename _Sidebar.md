@@ -7,3 +7,5 @@
     * [[UI Methods|UI-Methods]]
     * [[Builtins|Builtins]]
         * [[Register Hook|Builtins#register_hook]]
+        * [[Register Hook|Builtins#register_tick]]
+        * [[Register Hook|Builtins#get_metric]]
