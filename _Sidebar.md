@@ -16,6 +16,7 @@
     * [[UI Methods|UI-Methods]]
         * [[Set Padding|UI-Methods#set_padding]]
         * [[Set Opacity|UI-Methods#set_opacity]]
+        * [[Set Position|UI-Methods#set_position]]
     * [[Builtins|Builtins]]
         * [[Register Hook|Builtins#register_hook]]
         * [[Register Tick|Builtins#register_tick]]
