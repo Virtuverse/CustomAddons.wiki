@@ -16,6 +16,9 @@ Developer resources for authoring custom plugins for the Virtuverse platform.
 
 ## Developing A Custom Addon
 
+We have a detailed guide to getting up and running here: [Creating A New Addon](Create-A-New-Addon)
+
+Otherwise, you can dive into the documentation and strike your own path creating Addons for Virtuverse!
 
 ## Distribution
 
