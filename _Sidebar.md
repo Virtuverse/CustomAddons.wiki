@@ -1,4 +1,4 @@
 
-
-[[--Primitives|Reference---Primitives]]
-[[---Canvas|Reference---Primitives#canvas]]
+* 
+* [[Primitives|Reference---Primitives]]
+    * [[Canvas|Reference---Primitives#canvas]]
