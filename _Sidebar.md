@@ -1,5 +1,6 @@
 
 * [[Home|Home]]
+* [[Addons|Addon-Philosophy]]
 * [[Create An Addon|Create-A-New-Addon]]
 * Reference
     * [[Primitives|Reference---Primitives]]
