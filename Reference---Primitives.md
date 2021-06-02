@@ -58,3 +58,13 @@ Example: ```{xmin=0.0, ymin=0.0, xmax=0.0, ymax=0.0}```
 <img src="https://github.com/Virtuverse/CustomAddons/blob/wiki/anchors.png" width="60%" height="60%"/>
 
 The values of an anchor go from **0.0** to **1.0** And refer to where the widgets anchor point starts and ends. Anchoring a widget to the center of the screen would be: ```{xmin=0.5, ymin=0.5, xmax=0.5, ymax=0.5}``` and anchoring it to the entire right hand side of the screen (the blue bar) would be ```{xmin=1.0, ymin=0.0, xmax=1.0, ymax=1.0}```
+
+**offset:** ```{l=<float:left offset in pixels>, t=<float:top offset in pixels>, r=<float:right offset in pixels>, b=<float:bottom offset in pixels>}```
+
+Offsets let you define the full size of the child you're attaching to the canvas. As an example using a child anchored to the top left of the screen:
+
+<img src="https://github.com/Virtuverse/CustomAddons/blob/wiki/canvas_offset.png" width="60%" height="60%"/>
+
+This offset: ```{l=45.0, t=5.0, r=140.0, b=40.0}``` would start the widget 45 pixels offset to the right and 5 from the bottom of the anchor point. Because of the anchoring, the right and bottom offset now define the total area assigned to the widget, being 140 pixels wide and 40 pixels high.
+
+Offsets can be negative.
