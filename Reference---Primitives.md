@@ -92,3 +92,28 @@ Alignment is a translation of where to place the widget in relation to its origi
 <img src="https://github.com/Virtuverse/CustomAddons/blob/wiki/canvas_alignment.png" width="60%" height="60%"/>
 
 As per this image you can move the entire widget around its origin point using the alignment. Setting both to 0.5 would center the widget on its origin.
+
+## Overlay
+- :heavy_check_mark: Supports Multiple Children
+
+## Vertical & Horizontal Box
+- :heavy_check_mark: Supports Multiple Children
+
+## Size Box
+- :heavy_check_mark: Supports One Child
+
+## Scale Box
+- :heavy_check_mark: Supports One Child
+
+## Text
+- :x: Supports No Children
+
+## Image
+- :x: Supports No Children
+
+## Progress Bar
+- :x: Supports No Children
+
+## Button
+- :heavy_check_mark: Supports One Child
+
