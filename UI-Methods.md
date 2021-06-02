@@ -19,7 +19,7 @@ Sets the opacity of a widget (and all its' children), values can be in the range
 set_opacity(<str:element_id>, <float:opacity>)
 ```
 
-### Set Position
+### set_position
 
 Sets the position of any widget that's a direct child of a canvas widget. Important! This can only be used for widgets that were added to the screen via the ```add_to_canvas``` method.
 
