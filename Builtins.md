@@ -8,6 +8,44 @@ Builtins are internal methods exposed to the Lua Addons.
 
 ## Reference
 
+### register_hook
+
+register_hook tells the game client that you want a particular function called whenever a specific event happens within the game 
+
+**Usage:**
+
+```lua
+register_hook(<int:hook_id>, <str:function_name>)
+```
+
+**Example:**
+
+```lua 
+register_hook(2, "on_equipment_changed")
+
+function on_equipment_changed(item)
+    console_log("Equipped: " .. item)
+end
+```
+
+#### Hook Reference
+
+| Hook                         | Id      | Arguments | Notes |
+| ---------------------------- | ------- | --------- | ----- |
+| SYSTEM_ERROR                 | 0       | <str:error_message> | Called whenever an internal error is caught within the game client  |
+| PLAYER_EQUIP_ITEM            | 2       | <str:item_name> | Called whenever an player changes their mainhand equipment  |
+
+### register_tick
+
+register_tick tells the game client you want a particular function to be called at every frame of the game. 
+
+**Usage:** 
+
+```lua
+register_tick(<str:function_name>)
+```
+
+**Warning:** on_tick functions can be incredibly expensive for a machine due to them running every frame, use sparingly. We'll be adding timeouts and slower asyncrounous call support in the near future.
 
 ### get_metric
 
@@ -16,6 +54,8 @@ get_metric(<str:metric_name>) -> <?:?>
 ```
 
 get_metric will retrieve an internal metric from the game client, type and value is variable based on the metric name passed in.
+
+#### Metric Reference
 
 | Metric                       | Type    | Default | Notes |
 | ---------------------------- | ------- | ------- | ----- |
