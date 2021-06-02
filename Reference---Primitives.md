@@ -126,18 +126,105 @@ Will add two images to a vertical box, with the first taking up 2/3rds (1.0 / 1.
 ## Size Box
 - :heavy_check_mark: Supports One Child
 
+Size boxes can contain one child and you can specify exact dimensions for them.
+
+```lua
+size_box = draw_size_box{width=600, height=160}
+```
+
 ## Scale Box
 - :heavy_check_mark: Supports One Child
+
+Scale boxes can scale their inner content to fit the dimensions of their parent.
+
+```lua
+scale_box = draw_scale_box()
+```
 
 ## Text
 - :x: Supports No Children
 
+Text lets widgets render text on the screen, cannot have children.
+
+```lua
+equipment_text = draw_text{text=<str:text>, font=<str:font:default="regular">, size=<int:font_size:default=12>, colour=<str:colour>}
+```
+
+Font is currently static and set to Virtuverse's main game font, it can take the value of either 'regular', 'bold' or 'semibold'
+Colour is a string colour struct that looks like ```"(R=0.0,G=1.0,B=0.1,A=1.0)"```
+
+### Methods
+
+**set_text:** will set the text on a particular text widget.
+
+```lua
+set_text(<str:text_widget_id>, <str:text>)
+```
+
+**text_align:** Aligns the text
+
+```lua
+text_align(<str:text_widget_id>, <str:alignment>)
+```
+
+Where alignment is one of: 'left', 'centre', 'right'
+
 ## Image
 - :x: Supports No Children
+
+Images support rendering of any image file (.png) stored within the ```Content``` directory in your addon folder.
+
+```lua
+image = draw_image(<str:image_filename>, <str:colour>)
+```
+
+Where the image_filename is the filename of the image within the ```<Addon>/Content``` folder.
+Colour is a string struct that takes the form: ```"(R=0.0,G=1.0,B=0.1,A=1.0)"```
 
 ## Progress Bar
 - :x: Supports No Children
 
+Progress bars fill based on a percentage value passed to them (from 0.0 to 1.0).
+
+```lua
+reload = draw_progress_bar{bg=<str:background_image>, fill=<str:fill_image>}
+```
+
+You can pass both a background and fill image to use as the texture.
+
+### Methods
+
+```lua
+set_percent(<str:progress_bar_id>, <float:percent>
+```
+
 ## Button
 - :heavy_check_mark: Supports One Child
 
+Buttons allow players to interact with widgets
+
+```lua
+btn = draw_button(<str:button_type>)
+```
+
+**button_type:** Can either be unset or X at the moment, where X renders a close button. Leaving it unset gives a transparent button. 
+
+TODO: Custom button images
+
+### Methods
+
+All button methods take an id, action and target_id that gets passed on to the action.
+
+These examples all use built-in helpers that use the driver system for performing actions, such as fading in, or removing UI elements from the widget hierarchy. 
+
+```lua
+on_btn_hover(btn.id, "driver::fade_in", box.id)
+```
+
+```lua
+on_btn_unhover(btn.id, "driver::fade_out", box.id)
+```
+
+```lua
+on_btn_click(btn.id, "driver::destroy", box.id)
+```
