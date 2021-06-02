@@ -33,11 +33,14 @@ More features and methods will be added over time, so check back regularly for m
 
 Adding a child to another widget, where it's supported, is very simple. Simply calling:
 
-```add_to_panel{child=<required:str:child_id>, parent=<required:str:parent_id>, halign=<str:horizontal_alignment:default=fill>, valign=<str:vertical_alignment:default=fill>}```
+```lua
+add_to_panel{child=<required:str:child_id>, parent=<required:str:parent_id>, halign=<str:horizontal_alignment:default=fill>, valign=<str:vertical_alignment:default=fill>}
+```
 
 Will add the child widget once it's been created into the parent.
 
 **halign** is one of **left, centre, right, fill**
+
 **valign** is one of **top, centre, bottom, fill**
 
 Both of these determine how the content aligns or fills the available space of their parent. 
