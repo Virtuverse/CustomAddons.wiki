@@ -67,4 +67,12 @@ Offsets let you define the full size of the child you're attaching to the canvas
 
 This offset: ```{l=45.0, t=5.0, r=140.0, b=40.0}``` would start the widget 45 pixels offset to the right and 5 from the bottom of the anchor point. Because of the anchoring, the right and bottom offset now define the total area assigned to the widget, being 140 pixels wide and 40 pixels high.
 
-Offsets can be negative.
+Offsets can be negative
+
+**alignment:**
+
+Alignment is a translation of where to place the widget in relation to its origin point (usually the top left corner of the widget), the default is ```{x=0.0, y=0.0}```.
+
+<img src="https://github.com/Virtuverse/CustomAddons/blob/wiki/canvas_alignment.png" width="60%" height="60%"/>
+
+As per this image you can move the entire widget around its origin point using the alignment. Setting both to 0.5 would center the widget on its origin.
