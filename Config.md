@@ -13,7 +13,8 @@ The ```config.json``` file lives at the root directory of your Addon. By default
     "website": "https://virtuverse.io",
     "version": "0.0.1",
     "supports_version": "0.8.0",
-    "description": ""
+    "description": "",
+    "replaces": [],
     "config": {
         ...
     }
@@ -22,10 +23,11 @@ The ```config.json``` file lives at the root directory of your Addon. By default
 
 The fields are as follows:
 
-* **name:** The name of the addon, is what will be shown to players in-game via the Addon UI
+* **REQUIRED: name:** The name of the addon, is what will be shown to players in-game via the Addon UI
 * **developer:** For use if you want to put your, or your groups, name against the addon. 
 * **website:** Again for use in showing a website URL, these will be clickable in-game to take a user directly to your website.
-* **version:** The version for this build of the addon.
-* **supports_version:** The version of the game this addon supports. Note: If an addon gets too far out of date, the game will automatically disable it.
-* **description:** A description for the addon, and what it does. 
-* **config:** A nested structure of configurable options that are presented to the user of the Addon
+* **REQUIRED: version:** The version for this build of the addon.
+* **REQUIRED: supports_version:** The version of the game this addon supports. Note: If an addon gets too far out of date, the game will automatically disable it.
+* **description:** A description for the addon, and what it does.
+* **replaces:** A list of internal system UI's this addon replaces, these will no longer be loaded if this addon is enabled.
+* **config:** A nested structure of configurable options that are presented to the user of the Addon.
