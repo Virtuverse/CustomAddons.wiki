@@ -67,4 +67,5 @@ get_metric will retrieve an internal metric from the game client, type and value
 | weapon::name                 | str     | ""      | Returns the name of the currently equipped item, return an empty string if no item is equipped |
 | weapon::ammo_count_uses      | int     | -1      | Gets the ammo count of the current equipped item, as uses. |
 | weapon::ammo_count_absolute  | int     | -1      | Gets the ammo count of the current equipped item. |
+| player::currency::aurum      | double  | 0.0     | Gets the players current aurum count. |
 | ui::mouse_position           | Vec2D   | {x=0.0, y=0.0}  | Returns the x and y pixel coordinates of the players mouse on screen |
