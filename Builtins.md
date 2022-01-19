@@ -69,3 +69,4 @@ get_metric will retrieve an internal metric from the game client, type and value
 | weapon::ammo_count_absolute  | int     | -1      | Gets the ammo count of the current equipped item. |
 | player::currency::aurum      | double  | 0.0     | Gets the players current aurum count. |
 | ui::mouse_position           | Vec2D   | {x=0.0, y=0.0}  | Returns the x and y pixel coordinates of the players mouse on screen |
+| player::location             | Vec2D   | {x=0.0, y=0.0}  | Returns the x and y coordinates of the players position in the world |
